@@ -15,7 +15,7 @@
 <li><strong>Brightspace.</strong> “AU's Learning Management System used for online course management and e-learning” (Student.AU.DK, 13/11/2026). If it stopped working, I would not be able to access the courses’ plans or read the latest communications by the professors.</li> 
 <li><strong>Leghe FC.</strong> The app I use to play fantasy football, a very common game in Italy. It was chosen by my group of friends for its user-friendly interface.</li>
 </ol></p> 
-</body>
+
 
 ## Analysis of three apps
 <p><strong>SielteID</strong></p>
