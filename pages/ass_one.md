@@ -47,25 +47,26 @@ Quadronica is an Italian-based company, which means it has to adhere to GDPR and
 
 ## References
 <ul>
-<li> Di Baldo, E. (4/11/2026). Fantacalcio 2026/2027, quanto vale il business in Italia? Money.it. https://www.money.it/fantacalcio-202627-quanto-vale-il-business-in-italia</li> 
-<li> Gilbert, D. (20/2/2014). Factbox: WhatsApp - By the Numbers. International Business Times. https://www.ibtimes.co.uk/factbox-whatsapp-by-numbers-1437190</li> 
-<li> Google. (n.d.). How to recover your Google Account or Gmail. Retrieved 25/11/2026 from https://support.google.com/accounts/answer/7682439?hl=en</li> 
-<li> Gratton, P. (25/9/2026). How WhatsApp Makes Money. Investopedia. https://www.investopedia.com/articles/personal-finance/040915/how-whatsapp-makes-money.asp</li> 
-<li> Kopstein, J. (6/4/2016). WhatsApp's Encryption Was Funded By Same Members of Congress Trying to Weaken It. Retrieved 30/11/2026 from https://www.benton.org/headlines/whatsapps-encryption-was-funded-same-members-congress-trying-weaken-it</li> 
-<li> Microsoft. (n.d.). Help with the Microsoft account recovery form. Retrieved 25/11/2026 from https://support.microsoft.com/en-us/account-billing/help-with-the-microsoft-account-recovery-form-b19c02d1-a782-dee6-93c3-dc8113b20c42</li> 
-<li> MitID. (n.d.). About MitID. Retrieved 25/11/2026 from https://www.mitid.dk/en-gb/about-mitid/</li> 
-Parlangeli, D. (04/12/2013). Identità digitale, come funzionerà la certificazione. WIRED. https://www.wired.it/internet/web/2013/12/04/spid-certificazione-identita-digitale/</li> 
-<li> Redazione. (13/10/2026). “Filo Conduttore”. La vicenda Sielte sollecita un quesito: quali controlli di tutela e compliance sui fornitori strategici? Italia nel Fururo. https://www.italianelfuturo.com/sielte-inchiesta-filo-conduttore-controlli-fornitori/</li> 
-<li> SielteID. (n.d.). Cos’è SielteID. Retrieved 25/11/2026 from https://www.sielteid.it/cose-sielteid</li> 
-<li> SignicatDocumentation. (n.d.). Public System for Digital Identity (SPID). Retrieved 30/11/2026 from https://developer.signicat.com/identity-methods/spid/about-spid/</li> 
-<li> staysin.eu. (n.d.). www.sielteid.it. Retrieved 30/11/2026 from https://staysin.eu/www.sielteid.it</li> 
-<li> Student.AU.DK. (13/11/2026). Brightspace. Retrieved 25/11/2026 from https://studerende.au.dk/en/studies/subject-portals/aarhus-bss/brightspace</li> 
-<li> Swire, N. (28/10/2019). Applying the CLOUD Act to the U.S.-U.K. Bilateral Data Access Agreement. Retrieved 30/11/2026 from https://www.lawfaremedia.org/article/applying-cloud-act-us-uk-bilateral-data-access-agreement</li> 
-<li> Teleborsa. (29/07/2025). Perché lo SPID diventa a pagamento e da quando? Cosa succede adesso. Retrieved 30/11/2026 from https://www.teleborsa.it/Guide/2025/07/29/perche-lo-spid-diventa-a-pagamento-e-da-quando-cosa-succede-adesso-1.html</li> 
-<li> Webloom. (n.d.). SpID: vantaggi e opportunità per i privati. Retrieved 30/11/2026 from https://www.webloom.it/spid-vantaggi-e-opportunita-per-i-privati/</li> 
-<li> WhatsApp. (16/02/2024). WhatsApp Privacy Policy. https://www.whatsapp.com/legal/privacy-policy-eea/revisions/20240216#privacy-policy-our-global-operations</li> 
-<li> WhatsApp. (n.d.). About WhatsApp. Retrieved 30/11/2026 from https://www.whatsapp.com/about?lang=en</li> 
-<li> Zoppo, A. (6/3/2026). Perché la Serie A ha comprato il Fantacalcio e quanto l’ha pagato. Borsa&Finanza. https://borsaefinanza.it/perche-serie-a-ha-comprato-antacalcio-e-quanto-ha-pagato/ </li> 
+<li> Di Baldo, E. (4/11/2026). Fantacalcio 2026/2027, quanto vale il business in Italia? Money.it. <a href="https://www.money.it/fantacalcio-202627-quanto-vale-il-business-in-italia">https://www.money.it/fantacalcio-202627-quanto-vale-il-business-in-italia</a></li> 
+<li> Gilbert, D. (20/2/2014). Factbox: WhatsApp - By the Numbers. International Business Times. <a href="https://www.ibtimes.co.uk/factbox-whatsapp-by-numbers-1437190">https://www.ibtimes.co.uk/factbox-whatsapp-by-numbers-1437190 </a></li> 
+    <li> Google. (n.d.). How to recover your Google Account or Gmail. Retrieved 25/11/2026 from <a href="https://support.google.com/accounts/answer/7682439?hl=en">https://support.google.com/accounts/answer/7682439?hl=en </a></li> 
+<li> Gratton, P. (25/9/2026). How WhatsApp Makes Money. Investopedia. <a href="https://www.investopedia.com/articles/personal-finance/040915/how-whatsapp-makes-money.asp">https://www.investopedia.com/articles/personal-finance/040915/how-whatsapp-makes-money.asp</a></li> 
+<li> Kopstein, J. (6/4/2016). WhatsApp's Encryption Was Funded By Same Members of Congress Trying to Weaken It. Retrieved 30/11/2026 from <a href="https://www.benton.org/headlines/whatsapps-encryption-was-funded-same-members-congress-trying-weaken-it">https://www.benton.org/headlines/whatsapps-encryption-was-funded-same-members-congress-trying-weaken-it</a></li> 
+<li> Microsoft. (n.d.). Help with the Microsoft account recovery form. Retrieved 25/11/2026 from <a href="https://support.microsoft.com/en-us/account-billing/help-with-the-microsoft-account-recovery-form-b19c02d1-a782-dee6-93c3-dc8113b20c42">https://support.microsoft.com/en-us/account-billing/help-with-the-microsoft-account-recovery-form-b19c02d1-a782-dee6-93c3-dc8113b20c42</a></li> 
+<li> MitID. (n.d.). About MitID. Retrieved 25/11/2026 from <a href="https://www.mitid.dk/en-gb/about-mitid/">https://www.mitid.dk/en-gb/about-mitid/</a></li> 
+Parlangeli, D. (04/12/2013). Identità digitale, come funzionerà la certificazione. WIRED. <a href="https://www.wired.it/internet/web/2013/12/04/spid-certificazione-identita-digitale/">https://www.wired.it/internet/web/2013/12/04/spid-certificazione-identita-digitale/</a></li> 
+<li> Redazione. (13/10/2026). “Filo Conduttore”. La vicenda Sielte sollecita un quesito: quali controlli di tutela e compliance sui fornitori strategici? Italia nel Fururo. <a href="https://www.italianelfuturo.com/sielte-inchiesta-filo-conduttore-controlli-fornitori/">https://www.italianelfuturo.com/sielte-inchiesta-filo-conduttore-controlli-fornitori/</a></li> 
+<li> SielteID. (n.d.). Cos’è SielteID. Retrieved 25/11/2026 from <a href="https://www.sielteid.it/cose-sielteid">https://www.sielteid.it/cose-sielteid</a></li> 
+<li> SignicatDocumentation. (n.d.). Public System for Digital Identity (SPID). Retrieved 30/11/2026 from <a href="https://developer.signicat.com/identity-methods/spid/about-spid/">https://developer.signicat.com/identity-methods/spid/about-spid/</a>
+</li> 
+<li> staysin.eu. (n.d.). www.sielteid.it. Retrieved 30/11/2026 from <a href="https://staysin.eu/www.sielteid.it">https://staysin.eu/www.sielteid.it</a></li> 
+<li> Student.AU.DK. (13/11/2026). Brightspace. Retrieved 25/11/2026 from <a href="https://studerende.au.dk/en/studies/subject-portals/aarhus-bss/brightspace">https://studerende.au.dk/en/studies/subject-portals/aarhus-bss/brightspace</a></li> 
+<li> Swire, N. (28/10/2019). Applying the CLOUD Act to the U.S.-U.K. Bilateral Data Access Agreement. Retrieved 30/11/2026 from <a href="https://www.lawfaremedia.org/article/applying-cloud-act-us-uk-bilateral-data-access-agreement">https://www.lawfaremedia.org/article/applying-cloud-act-us-uk-bilateral-data-access-agreement</a></li> 
+<li> Teleborsa. (29/07/2025). Perché lo SPID diventa a pagamento e da quando? Cosa succede adesso. Retrieved 30/11/2026 from <a href="https://www.teleborsa.it/Guide/2025/07/29/perche-lo-spid-diventa-a-pagamento-e-da-quando-cosa-succede-adesso-1.html">https://www.teleborsa.it/Guide/2025/07/29/perche-lo-spid-diventa-a-pagamento-e-da-quando-cosa-succede-adesso-1.html</a></li> 
+<li> Webloom. (n.d.). SpID: vantaggi e opportunità per i privati. Retrieved 30/11/2026 from <a href="https://www.webloom.it/spid-vantaggi-e-opportunita-per-i-privati/">https://www.webloom.it/spid-vantaggi-e-opportunita-per-i-privati/</a></li> 
+<li> WhatsApp. (16/02/2024). WhatsApp Privacy Policy. <a href="https://www.whatsapp.com/legal/privacy-policy-eea/revisions/20240216#privacy-policy-our-global-operations">https://www.whatsapp.com/legal/privacy-policy-eea/revisions/20240216#privacy-policy-our-global-operations</a></li> 
+<li> WhatsApp. (n.d.). About WhatsApp. Retrieved 30/11/2026 from <a href="https://www.whatsapp.com/about?lang=en">https://www.whatsapp.com/about?lang=en</a></li> 
+<li> Zoppo, A. (6/3/2026). Perché la Serie A ha comprato il Fantacalcio e quanto l’ha pagato. Borsa&Finanza. <a href="https://borsaefinanza.it/perche-serie-a-ha-comprato-antacalcio-e-quanto-ha-pagato/">https://borsaefinanza.it/perche-serie-a-ha-comprato-antacalcio-e-quanto-ha-pagato/</a></li> 
 </ul>
 
 

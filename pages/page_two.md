@@ -16,5 +16,5 @@ Open-source software has some disadvantages stemming from the same characteristi
 </ul>
 
 ## References
--[https://www.nibusinessinfo.co.uk/content/disadvantages-open-source-software](https://www.nibusinessinfo.co.uk/content/disadvantages-open-source-software)
--[https://opensource.guide/legal/](https://opensource.guide/legal/)
+<ul><li> <a href="https://www.nibusinessinfo.co.uk/content/disadvantages-open-source-software">https://www.nibusinessinfo.co.uk/content/disadvantages-open-source-software</a></li>
+<li> <a href="https://opensource.guide/legal/">https://opensource.guide/legal/</a></li>

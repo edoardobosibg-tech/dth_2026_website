@@ -27,8 +27,8 @@
 <p>The pause should be one layer among several. Platforms need to remove fake profiles faster, and families need to talk about scams without shame. A simple rule still helps: never send money to someone you have not met in real life.</p>
 
 ## References
-<ul><li> Herlufsen, K. (28/11/2026). Kærlighedssvindel: Millionvis af kroner ender hos bagmænd. Samvirke. https://samvirke.dk/artikler/kaerlighedssvindel-millionvis-af-kroner-ender-hos-bagmaend</li>
-<li>McAfee. (27/1/2026). How Romance Scammers are Using Deepfakes to Swindle Victims. Retrieved 1/12/2026 from https://www.mcafee.com/blogs/ai/how-romance-scammers-are-using-deepfakes-to-swindle-victims/</li></ul>
+<ul><li> Herlufsen, K. (28/11/2026). Kærlighedssvindel: Millionvis af kroner ender hos bagmænd. Samvirke. <a href="https://samvirke.dk/artikler/kaerlighedssvindel-millionvis-af-kroner-ender-hos-bagmaend">https://samvirke.dk/artikler/kaerlighedssvindel-millionvis-af-kroner-ender-hos-bagmaend</a></li>
+<li>McAfee. (27/1/2026). How Romance Scammers are Using Deepfakes to Swindle Victims. Retrieved 1/12/2026 from <a href="https://www.mcafee.com/blogs/ai/how-romance-scammers-are-using-deepfakes-to-swindle-victims/">https://www.mcafee.com/blogs/ai/how-romance-scammers-are-using-deepfakes-to-swindle-victims/</a></li></ul>
 
 
 </body>
