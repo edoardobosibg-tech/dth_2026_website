@@ -67,9 +67,32 @@ const moveCarousel = (e, direction) => {
         featureArt(artInFocus);
         btnRight.classList.remove("btnDisabled");
         btnRight.removeAttribute("disabled");
+        if (direction == "prev") {
+          artInFocus = "2";
+          featureArt(artInFocus);
+        } else if (direction == "next") {
+          artInFocus = "4";
+          featureArt(artInFocus);
+        }
+        break;
       }
       break;
-  }
+      case 4:
+      if (direction == "prev") {
+        artInFocus = "3";
+        featureArt(artInFocus);
+      } else if (direction == "next") {
+        artInFocus = "5";
+        featureArt(artInFocus);
+      }
+      break;
+      case 5:
+        if (direction == "prev") {
+          artInFocus = "4";
+          featureArt(artInFocus);
+        }
+        break;
+      }
 };
 
 // only pages that have a carousel get the buttons wired up
